@@ -135,6 +135,11 @@ the project adheres to [Semantic Versioning](https://semver.org/).
   editor's heat column only colours the program's own lines.
 
 ### Changed
+- **turbo-vision 4.4.1** (from 4.0.3). In the IDE: a letter typed in an
+  open menu runs its item, Alt plus a button's or check box's `~` letter
+  works in dialogs, the file dialogs can open and save outside the folder
+  they started in, non-ASCII text can be typed, and buttons show when they
+  are pressed.
 - An enumeration value takes FPC's size (4 bytes in FPC's modes, the
   fewest that fit in Delphi and TP modes) rather than 8, so records with
   enumeration fields have FPC's layout; `packed record`s are packed.
