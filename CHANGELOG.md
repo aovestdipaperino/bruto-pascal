@@ -119,6 +119,10 @@ the project adheres to [Semantic Versioning](https://semver.org/).
   TStringList`) are usable as class names.
 
 ### Fixed
+- The IDE no longer crashes ("RefCell already mutably borrowed") when
+  building, profiling, starting the debugger or choosing the primary file
+  with the Output window open, when saving an untitled file on close or
+  exit, or when a save fails.
 - **A primary file, as in Turbo Pascal and the FPC IDE** (Build ›
   Primary file…, Clear primary file, kept in the config): Build, Run,
   Debug and Profile work on it whichever window is focused, opening it
